@@ -1,0 +1,35 @@
+# Environment
+.env
+venv/
+.venv/
+
+# Node
+node_modules/
+dist/
+build/
+coverage/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Next.js
+.next/
+.nuxt/
+
+# Build outputs
+target/
+
+# Logs and data
+logs/
+data/
+*.log
+*.tmp
+*.temp
+
+# Round metadata
+score.json
